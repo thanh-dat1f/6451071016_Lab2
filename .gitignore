@@ -1,0 +1,14 @@
+# Ignore datasets, documents, archives, and images
+DATA/
+*.pdf
+*.docx
+*.doc
+*.zip
+*.rar
+*.png
+*.jpg
+*.jpeg
+*.txt
+*.tmp
+~$*
+.ipynb_checkpoints/
